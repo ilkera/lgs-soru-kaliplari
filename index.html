@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>LGS soru kalıpları</title>
+<meta name="claude:search" content="LGS'ye hazırlanan 8. sınıf öğrencisi için Türkçe çalışma sitesi. 2018-2026 sınavlarındaki 810 soru altı derste 111 soru kalıbına ayrılmış; her kalıbın çözümlü örneği, alıştırmaları ve çıkmış soru listesi var. Dersler renkli bantlardan seçilir, istatistikler konu ve yıl tablosunda görünür. Soru bankası, konu dağılımı, çıkmış sorular, çalışma rehberi olarak da aranabilir.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171c);--ink:light-dark(#17181c,#eceef2);--soft:light-dark(#565b67,#a9afbc);--line:light-dark(#d5d8df,#363a44);--dik:light-dark(#fdeee4,#3a2519);
+--mat:#1d4fb8;--fen:#0b7285;--tur:#c0341d;--ink2:#8a4b08;--din:#5f3dc4;--ing:#a61e6d;--c:#17181c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.mat{--c:var(--mat);--a:light-dark(#1d4fb8,#9dbbff)}.fen{--c:var(--fen);--a:light-dark(#0b7285,#7ed3e2)}.tur{--c:var(--tur);--a:light-dark(#b42f19,#ffa796)}.ink{--c:var(--ink2);--a:light-dark(#8a4b08,#f0b87c)}.din{--c:var(--din);--a:light-dark(#5f3dc4,#c0aeff)}.ing{--c:var(--ing);--a:light-dark(#a61e6d,#ff9fd3)}
+.mat,.fen,.tur,.ink,.din,.ing{--pale:color-mix(in srgb,var(--c) 11%,var(--bg))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15;font-weight:700;text-wrap:balance}h1{font-size:clamp(28px,4.4vw,42px)}h2{font-size:22px}h3{font-size:17px;line-height:1.3}
+p{margin:0}a{color:var(--a,var(--ink));text-underline-offset:3px}ol,ul{margin:0;padding-left:1.35em}li+li{margin-top:.35em}sup{font-size:.7em;line-height:0}
+button,input,select,summary{font:inherit;color:inherit}button,summary{cursor:pointer}summary{list-style:none}summary::-webkit-details-marker{display:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}.band :focus-visible,.d :focus-visible,.d>summary:focus-visible{outline-color:#fff;outline-offset:-4px}
+h1:focus{outline:0}
+/* menu */
+#menu{border-bottom:1px solid var(--line)}
+.top{padding:20px;display:grid;gap:14px}.top h2 a{color:inherit;text-decoration:none}.bs{display:grid;gap:14px}.ust{display:flex;flex-wrap:wrap;gap:8px}.bs h2{font-size:16px;font-weight:500;line-height:1.3}.bs h2:has(span:empty){font-size:23px;font-weight:700}.bs h2 span:not(:empty){display:block;font-size:23px;font-weight:700;line-height:1.15;margin-bottom:4px}.bs .in{white-space:nowrap;border:2px solid var(--ink);border-radius:22px;min-height:44px;padding:0 11px;display:grid;place-items:center;font-size:14px;font-weight:500;color:var(--ink);text-decoration:none}.bs .in:hover,.bs .in[aria-current]{background:var(--ink);color:var(--bg)}
+.bt{display:grid;gap:10px;justify-items:start}.bt a{display:inline-grid;min-height:56px;padding:8px 26px;border-radius:28px;place-items:center;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500;font-size:17px;line-height:1.25;text-align:center}.bt a+p+a{background:none;color:var(--ink);border:2px solid var(--ink)}.ds td,.ds th{padding:6px 12px 6px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400}.ds th{font-weight:500}.ds a{display:inline-flex;align-items:center;min-height:44px;margin-right:16px}.ds{width:auto;max-width:720px;justify-self:start}@media(max-width:420px){.bt a{padding:8px 18px;font-size:16px}.ds a{margin-right:10px}.ds td{padding-right:0}}.top label{display:grid;gap:6px;font-size:15px}
+input,select{height:48px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);padding:0 14px;font-size:16px;width:100%}
+#bul{display:grid}#bul a{display:flex;gap:12px;align-items:center;min-height:52px;padding:6px 0;border-top:1px solid var(--line);color:var(--ink);line-height:1.3}#bul i{width:14px;height:32px;background:var(--c);flex:none}#bul small{display:block;color:var(--soft);font-size:14px}
+.d{background:var(--c);color:#fff}.d>summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:62px;padding:8px 20px;font-size:20px;font-weight:500}.d>summary span{font-size:15px;font-weight:400;white-space:nowrap}.d[open]>summary{font-weight:700;font-size:25px}
+.d>div{padding:0 20px 18px}.uc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.uc a{height:46px;border:2px solid #fff;border-radius:23px;color:#fff;text-decoration:none;font-weight:500;font-size:15px;display:grid;place-items:center}.uc a[aria-current]{background:#fff;color:var(--c)}
+.l5 a{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:50px;padding:5px 0;border-top:1px solid #ffffff59;color:#fff;text-decoration:none;font-size:15px;line-height:1.3}.l5 b{font-size:20px}
+.l5 a[aria-current]{background:#fff;color:var(--c);margin:0 -10px;padding:5px 10px;font-weight:500}
+/* ust cubuk */
+#bar{position:sticky;top:0;z-index:2;background:var(--c);color:#fff;display:flex;justify-content:space-between;gap:12px;padding:0 20px;border-bottom:1px solid #ffffff40}#bar a{color:#fff;min-height:50px;display:flex;align-items:center;font-size:15px;line-height:1.2}
+/* sayfa */
+.band{background:var(--c);color:#fff;padding:22px 20px 24px;display:grid;gap:12px}.band p{max-width:62ch}.band .uc{margin:4px 0 0;max-width:460px}
+.ic{padding:24px 20px 48px;display:grid;gap:24px;max-width:1000px}.not{color:var(--soft);font-size:15px;max-width:68ch}
+.yil{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:2px;text-align:center;max-width:560px}.yil div{background:#ffffff2b;padding:5px 0;font-size:14px;line-height:1.3}.yil b{display:block;font-size:19px}.yil .v{background:#fff;color:var(--c)}
+.kl{display:grid}.kl a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:13px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}.kl a:hover b:first-child{text-decoration:underline}.kl b{font-weight:500;line-height:1.3}.kl .n{grid-row:span 2;font-size:26px;font-weight:700;color:var(--a);align-self:center}.kl small{font-size:14px;color:var(--soft);line-height:1.4}
+/* kalip icerigi */
+.k{display:grid;gap:18px}.k>*,.k div>*{max-width:72ch}.ne{font-size:18px;line-height:1.5}.iki{display:grid;gap:18px}.iki h3,.orn h3,.dik h3{margin-bottom:6px}
+.k .orn,.k .dik,.k .dgs,.k .not2{max-width:none}.orn{background:var(--pale);margin:0 -20px;padding:18px 20px;display:grid;gap:10px}.orn .orn{margin:0}.dik{background:var(--dik);margin:0 -20px;padding:16px 20px}.dgs{border:2px solid var(--a);border-radius:10px;padding:16px;display:grid;gap:12px}
+.so{font-weight:500}.mt{background:var(--bg);border-radius:6px;padding:12px 14px}.de .mt{background:var(--pale);margin-bottom:8px}
+.op{display:grid;gap:4px}.op.ik,.op.yan{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px}.em{font-size:34px;line-height:1.2;vertical-align:middle}
+.sek{background:#fff;color:#17181c;color-scheme:light;border-radius:6px;padding:12px;overflow-x:auto}.sek svg{display:block;max-width:100%;height:auto;margin:0 auto}
+.de{display:grid;gap:18px}.de li{margin:0}.de>li>.op,.de>li>.so{margin-bottom:8px}
+.coz{margin-top:8px}.k>.coz{margin-top:-6px}.orn .coz,.dgs .coz{margin:0}.coz>summary{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:23px;border:2px solid var(--a);color:var(--a);font-weight:500;font-size:15px}.orn>.coz>summary{background:var(--c);border-color:var(--c);color:#fff}.coz>div{padding-top:10px;display:grid;gap:8px}
+.k>h3{margin-bottom:-12px;font-size:20px}.k h2{margin-top:10px}.k h2 span{font-weight:400;font-size:15px;color:var(--soft)}
+.kg{display:grid;gap:10px;max-width:none!important}.kg .orn{margin:0;border-radius:8px;padding:16px}
+table{border-collapse:collapse;width:100%}.k td,.k th{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.45}.k th{color:var(--soft);font-weight:500}.k td.sg a{display:inline-grid;place-items:center;min-width:44px;min-height:44px;margin:-8px 0}
+.k table{max-width:900px}.tb td,.tb th{border:1px solid var(--line)!important;text-align:center!important;padding:6px 10px!important}.sek .tb td,.sek .tb th{border-color:#b9c0cf!important;color:#17181c}.k .tb{width:auto;margin:0 auto}.dort{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bl td:first-child{font-weight:500;width:38%}
+/* sorular */
+.sr{display:grid;gap:0;max-width:640px}.sr div{display:grid;grid-template-columns:4em minmax(0,1fr);padding:4px 0;border-top:1px solid var(--line);align-items:center}.sr span{display:flex;flex-wrap:wrap;gap:0 8px}.sr a{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:0 6px;font-weight:500}.sr em{font-style:normal;font-size:14px;color:var(--soft);align-self:center}
+.git{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.git a{min-height:62px;padding:8px 20px;display:grid;align-content:center;text-decoration:none;font-size:15px;line-height:1.25;background:color-mix(in srgb,var(--c) 18%,var(--bg));color:var(--ink)}.git a+a{background:var(--c);color:#fff;text-align:right}.git small{font-size:13px}
+/* tablo */
+.sec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px;border:2px solid var(--a);border-radius:25px;overflow:hidden}.sec button{border:0;background:none;height:46px;font-weight:500}.sec [aria-pressed=true]{background:var(--c);color:#fff}
+.ara{display:flex;flex-wrap:wrap;gap:14px;align-items:end}.ara .sec{flex:1 1 280px}.ara label{display:grid;gap:4px;font-size:14px;flex:0 1 220px}
+.h{table-layout:fixed}.h th,.h td{padding:0;height:46px;border-bottom:2px solid var(--bg)}.h thead th{height:30px;font-size:13px;font-weight:500;color:var(--soft)}.h th:first-child{width:37%;text-align:left}.h th:last-child{width:9%;text-align:right}.h td{text-align:center;font-weight:500;font-size:15px}.h td:last-child{text-align:right;font-weight:700;font-size:17px}
+.h th button{border:0;background:none;text-align:left;width:100%;min-height:46px;padding:4px 8px 4px 0;font-size:15px;line-height:1.2;font-weight:400;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}.h [aria-expanded=true]{font-weight:700}
+.h .ac td{text-align:left;font-size:16px;font-weight:400;background:var(--pale);padding:12px 14px;height:auto}
+.pr{display:flex;height:40px}.pra{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px;font-size:15px}.pra i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-1px}
+/* genel bakis */
+@media(max-width:899px){.gen{display:none}}.ack{max-width:62ch;margin:8px 0 0}.gb{display:grid;gap:24px;margin-top:20px}.gb a{display:grid;gap:7px;color:var(--ink);text-decoration:none}.gb .u{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 16px}.gb a>b{font-size:19px;font-weight:700}.gb a:hover>b{text-decoration:underline}.gb .s{display:flex;height:34px;gap:2px}.gb .s i{background:color-mix(in srgb,var(--c) 28%,var(--bg))}.gb .s i.bes{background:var(--c)}.gb .u{font-size:16px}
+.nas{display:grid;gap:12px}
+body.i #menu{display:none}body:not(.i) #bar{display:none}
+@media(min-width:900px){
+body{display:grid;grid-template-columns:340px minmax(0,1fr)}
+#menu,body.i #menu{display:block;position:sticky;top:0;height:100vh;height:100dvh;overflow-y:auto;border:0;border-right:1px solid var(--line)}#bar,body.i #bar{display:none}html{scroll-padding-top:20px}
+.band{padding:36px 44px 32px}.ic{padding:32px 44px 64px}.orn,.dik{margin:0;border-radius:10px;padding:20px 24px}.iki{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.op.yan{grid-template-columns:repeat(4,auto);justify-content:start;gap:28px}.git a{padding:8px 44px}.h th:first-child{width:42%}.h th:last-child{width:7%}.d>summary{min-height:56px}.d[open]>summary{font-size:22px}.d .uc a{font-size:14px}}
+@media(max-width:420px){.k td,.k th{font-size:14px;padding-right:8px}.sek{padding:10px 6px}.tb td,.tb th{padding:5px 6px!important}.uc a{font-size:14px}.op.yan,.op.ik{gap:6px 12px}.dort{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<nav id="menu" aria-label="Dersler">
+<div class="top"><div class="bs"><h2><a href="#"><span id="ad"></span>LGS soru kalıpları</a></h2><div class="ust"><a class="in" id="ba" href="#basla">Nereden başlamalı?</a><a class="in" id="in" href="#dosyalar">Dosyaları indir</a></div></div><label for="ara">Soruda ne görüyorsun?<input id="ara" type="search" placeholder="grafik, tam kare, en az…" autocomplete="off"></label><div id="bul" aria-live="polite"></div></div>
+<div id="ders"></div></nav>
+<div><div id="bar"></div><main id="m"></main></div>
+<script src="veri.js"></script>
+<script src="ayar.js"></script>
+<script>{
+const $=i=>document.getElementById(i),Y=[2018,2019,2020,2021,2022,2023,2024,2025,2026],
+D=Object.fromEntries(DERSLER.map(d=>[d.id,d])),
+say=(d,f)=>Y.map(y=>d.sorular.filter(s=>s[0]==y&&f(s)).length),
+pdf=(d,s)=>PDF[d.bolum][s[0]]+'#page='+s[4],
+iptal=(d,s)=>d.id=='fen'&&s[0]==2024&&s[1]==13,
+sade=t=>t.toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/[\u0300-\u036f]/g,''),
+top=a=>a.reduce((x,y)=>x+y,0);
+for(const d of DERSLER)for(const k of d.kaliplar)k.ara=sade([k.ad,k.i,(k.h.match(/<ul>.*?<\/ul>/)||[''])[0],...new Set(d.sorular.filter(s=>s[3]==k.n).map(s=>d.konular[s[2]]))].join(' ').replace(/<[^>]+>/g,' '));
+
+const uc=(d,s)=>`<div class="uc">${[['','Kalıplar'],['-istatistik','İstatistik'],['-rehber','Rehber']].map(([x,a])=>`<a href="#${d.id}${x}"${s===x?' aria-current="page"':''}>${a}</a>`).join('')}</div>`;
+// yil yil soru baglantilari
+const liste=(d,L)=>`<div class="sr">${Y.map(y=>{const a=L.filter(s=>s[0]==y);return a.length?`<div><b>${y}</b><span>${a.map(s=>`<a href="${pdf(d,s)}" target="_blank" rel="noopener" aria-label="${y} ${d.ad} ${s[1]}. soru, PDF sayfa ${s[4]}">${s[1]}</a>${iptal(d,s)?'<em>sonradan iptal edildi</em>':''}`).join('')}</span></div>`:''}).join('')}</div>`;
+
+function menu(did,n,s){
+ $('ders').innerHTML=DERSLER.map(d=>{const ac=d.id==did,L=d.kaliplar.slice(0,5);if(ac&&n>5)L.push(d.kaliplar[n-1]);
+ return `<details class="d ${d.id}" name="ders"${ac?' open':''}><summary>${d.ad}<span>${d.kaliplar.length} kalıp</span></summary><div>${uc(d,ac?s:null)}<div class="l5">${L.map(k=>`<a href="#${d.id}-${k.n}"${ac&&k.n==n?' aria-current="page"':''}><span>${k.ad}</span><b>${k.s}</b></a>`).join('')}<a href="#${d.id}">${d.kaliplar.length} kalıbın hepsini göster</a></div></div></details>`}).join('')}
+
+function ana(){return `<div class="ic"><div class="gen"><h1 tabindex="-1">Bir ders seç</h1><p class="ack">Soldaki menüden bir derse dokun; en sık çıkan kalıpları açılır. Hangi dersten başlayacağını bilmiyorsan <a href="#basla">Nereden başlamalı?</a> sayfasına bak.</p></div><p class="not">Sorular ve cevap anahtarları MEB’in. Konu etiketlerini, kalıpları, örnekleri ve açıklamaları Claude (yapay zekâ) hazırladı; bir öğretmen denetlemedi.</p></div>`}
+
+function basla(){const sat=id=>{const d=DERSLER.find(x=>x.id==id),t=d.sorular.length,b=top(d.kaliplar.slice(0,5).map(k=>k.s));return `<a class="${d.id}" href="#${d.id}"><b>${d.ad}</b><span class="s"><i class="bes" style="flex:${b}"></i><i style="flex:${t-b}"></i></span><span class="u"><span>En sık beş kalıp: <b>${b} soru</b></span><span>Kalan: ${t-b} soru</span></span></a>`},din=DERSLER.find(x=>x.id=='din').kaliplar[0];
+return `<div class="ic"><h1 tabindex="-1">Nereden başlamalı?</h1><p class="ack">LGS’de aynı soru tipleri tekrar tekrar çıkıyor. Bu sitede her soru tipine <b>kalıp</b> diyoruz. Örneğin Din’deki “${din.ad}” bir kalıptır; 2018-2026 arasındaki dokuz sınavda bu tipte ${din.s} soru çıktı.</p>
+<div><h2>Din, İnkılap ve İngilizce: önce beş kalıp</h2><p class="ack">Bu derslerde soruların çoğu yalnız beş kalıptan çıktı. Önce o beşini öğren, sonra ötekilere geç.</p><div class="gb">${['din','ink','ing'].map(sat).join('')}</div></div>
+<div><h2>Matematik, Fen ve Türkçe: bütün kalıplar</h2><p class="ack">Bu derslerde sorular çok sayıda kalıba dağılıyor. En sık beş kalıp, soruların üçte birini bile getirmedi. Sık çıkandan başla, ama hepsini bitirmeyi hedefle.</p><div class="gb">${['mat','fen','tur'].map(sat).join('')}</div></div>
+<p class="not">Bir derse dokun; kalıpları, en sık çıkandan başlayarak görürsün.</p>
+<div class="nas"><h2>Nasıl çalışmalı?</h2><ol><li>Bir ders aç, günde bir kalıp seç.</li><li>Örneği önce kendin çöz, sonra “Çözümü göster”e dokun.</li><li>Alıştırmaları yap, ardından o kalıbın çıkmış sorularını MEB kitapçığından çöz.</li><li>2026 sınavını en sona sakla.</li></ol></div>
+<p class="not">Sorular ve cevap anahtarları MEB’in. Konu etiketlerini, kalıpları, örnekleri ve açıklamaları Claude (yapay zekâ) hazırladı; bir öğretmen denetlemedi. 810 sorunun 800’ü 111 kalıptan birine uyuyor. Yıllara bakarken unutma: 2020’de yalnız birinci dönem konuları soruldu, 2023’ün kapsamı daraltılmıştı, 2018 daha eski programa göreydi.</p></div>`}
+
+function ders(d){return `<div class="band"><h1 tabindex="-1">${d.ad}</h1><p>${d.sorular.length} sorudan çıkan ${d.kaliplar.length} kalıp. En çok sorulan en üstte.</p>${uc(d,'')}</div><div class="ic"><div class="kl">${d.kaliplar.map(k=>`<a href="#${d.id}-${k.n}"><b>${k.ad}</b><span class="n">${k.s}</span><small>${k.i}</small></a>`).join('')}</div><p class="not">Sağdaki sayı, kalıbın dokuz sınavda kaç kez çıktığını gösterir. Altındaki satır, soruda göreceğin işarettir.</p></div>`}
+
+function kalip(d,k){const L=d.sorular.filter(s=>s[3]==k.n),v=say(d,s=>s[3]==k.n),o=d.kaliplar[k.n-2],n=d.kaliplar[k.n];
+ return `<div class="band"><h1 tabindex="-1">${k.ad}</h1><p>Dokuz sınavda ${k.s} soru</p><div class="yil">${Y.map((y,i)=>`<div${v[i]?' class="v"':''}>${String(y).slice(2)}<b>${v[i]}</b></div>`).join('')}</div></div>
+<div class="ic"><div class="k">${k.h}</div>${k.ek?`<p>Aynı düşüncenin iki tarifeli örneği: <a href="${k.ek}">İki tarife ne zaman eşitlenir?</a></p>`:''}<div class="nas"><h2>Bu kalıbın çıkmış soruları</h2><p class="not">Soru numarasına dokun, MEB’in A kitapçığında o sayfa açılsın. Cevap anahtarı kitapçığın son sayfasında.</p>${liste(d,L)}</div></div>
+<div class="git">${o?`<a href="#${d.id}-${o.n}"><small>Önceki</small>${o.ad}</a>`:`<a href="#${d.id}">Bütün kalıplar</a>`}${n?`<a href="#${d.id}-${n.n}"><small>Sonraki</small>${n.ad}</a>`:`<a href="#${d.id}">Bütün kalıplar</a>`}</div>`}
+
+function rehber(d,e){const b=d.ekler;if(e)return `<div class="band"><h1 tabindex="-1">${e.ad}</h1>${e.kalip?'<p>26 kalıbın dışında bir ek örnek</p>':''}</div><div class="ic"><div class="k">${e.h}</div><p><a href="#${d.id}-rehber">Rehbere dön</a></p></div>`;
+ return `<div class="band"><h1 tabindex="-1">${d.ad} rehberi</h1><p>Nereden başlanacağı, her kalıpta karşına çıkan soru biçimleri ve bilgi sayfaları.</p>${uc(d,'-rehber')}</div><div class="ic"><div class="kl">${b.map(x=>`<a href="#${d.id}-${x.id}"><b>${x.ad}</b></a>`).join('')}</div></div>`}
+
+function dosyalar(){const A=AYAR.dosyalar,x=(f,a)=>`<a href="dosyalar/${f}" download>${a}</a>`,m=(b,y,a)=>`<a href="${PDF[b][y]}" target="_blank" rel="noopener">${a}</a>`;
+ return `<div class="ic"><h1 tabindex="-1">${A?'Dosyaları indir':'Çıkmış sorular'}</h1>${A?`<div class="bt">${AYAR.hepsi?`<a href="${AYAR.hepsi[0]}" download>Hepsini indir (zip, ${AYAR.hepsi[1]}&nbsp;MB)</a><p class="not">Kısa kalıp özetleri, örnekli kitapçıklar, istatistikler, Excel, hata defteri, matematik sunumu ve 2018-2026 çıkmış soruları. Dosya büyük; telefonda Wi-Fi ile indir.</p>`:''}<a href="${AYAR.calisma[0]}" download>${AYAR.hepsi?'Çıkmış sorular olmadan':'Çalışma dosyalarını indir'} (zip, ${AYAR.calisma[1]}&nbsp;MB)</a></div>
+<div class="nas"><h2>Tek tek</h2><table class="ds"><tbody>${DERSLER.map(d=>{const f={mat:'Matematik',fen:'Fen',tur:'Turkce',ink:'Inkilap',din:'Din',ing:'Ingilizce'}[d.id];return `<tr><th scope="row">${d.kisa}</th><td>${x(`LGS_${f}_soru_kaliplari.pdf`,'Kısa özet')}${x(`LGS_${f}_kaliplari_ornekli.pdf`,'Örnekli kitapçık')}${d.id=='mat'?x('LGS_Matematik_kaliplari_sunum.pptx','Sunum'):''}</td></tr>`}).join('')}<tr><th scope="row">Bütün dersler</th><td>${x('LGS_2018-2026_konu_istatistikleri.pdf','İstatistikler (PDF)')}${x('LGS_2018-2026_konu_dagilimi.xlsx','Konu dağılımı (Excel)')}${x('Hata_defteri_sablonu.pdf','Hata defteri')}</td></tr></tbody></table></div>`:'<p class="not">Kitapçıklar MEB’in sitesinden açılır.</p>'}
+<div class="nas"><h2>${A?'Çıkmış sorular, MEB’den':'MEB kitapçıkları'}</h2><table class="ds"><tbody>${[...Y].reverse().map(y=>`<tr><th scope="row">${y}</th><td>${m('Sayisal',y,'Sayısal')}${m('Sozel',y,'Sözel')}</td></tr>`).join('')}</tbody></table></div></div>`}
+
+let tur='konu',sira='top',acik=-1;
+function ist(d){
+ const R=tur=='konu'?d.konular.map((a,i)=>({a,i,f:s=>s[2]==i})):[...d.kaliplar.map(k=>({a:k.ad,i:k.n,k,f:s=>s[3]==k.n})),...(d.sorular.some(s=>!s[3])?[{a:'Kalıba girmeyen',i:0,f:s=>!s[3]}]:[])];
+ for(const r of R){r.v=say(d,r.f);r.t=top(r.v);r.u=top(r.v.slice(6))}
+ const en=Math.max(...R.flatMap(r=>r.v)),ilk=R.filter(r=>!/^Diğer|girmeyen/.test(r.a)).sort((a,b)=>b.t-a.t)[0];
+ if(sira=='top')R.sort((a,b)=>b.t-a.t);if(sira=='son')R.sort((a,b)=>b.u-a.u||b.t-a.t);if(sira=='ad')R.sort((a,b)=>a.a.localeCompare(b.a,'tr'));
+ const koyu=matchMedia('(prefers-color-scheme:dark)').matches&&document.documentElement.dataset.theme!='light'||document.documentElement.dataset.theme=='dark',
+ ton=x=>{if(!x)return'background:light-dark(#f2f3f5,#20232a);color:transparent';const p=en==1?48:[16,32,50,88,100][Math.min(4,Math.floor((x-1)/(en-1)*4.999))];return`background:color-mix(in srgb,var(--c) ${koyu?p*.8+20:p}%,var(--bg));color:${p>80||koyu?'#fff':'#17181c'}`},
+ P=[0,1,2].map(i=>d.sorular.filter(s=>s[6]==i).length),pc=['var(--c)','color-mix(in srgb,var(--c) 55%,#17181c)','#6b6f7a'],pa=['8. sınıfta','Alt sınıfta','Bulunamadı'];
+ return `<div class="band"><h1 tabindex="-1">En çok: ${ilk.a} (${ilk.t} soru)</h1><p>${d.ad}, 2018-2026, toplam ${d.sorular.length} soru</p>${uc(d,'-istatistik')}</div><div class="ic">
+<div class="ara"><div class="sec" role="group" aria-label="Tablo"><button type="button" id="t-konu" aria-pressed="${tur=='konu'}">Konular</button><button type="button" id="t-kalip" aria-pressed="${tur!='konu'}">Kalıplar</button></div><label for="sira">Sırala<select id="sira">${[['top','Toplam'],['son','Son üç sınav'],['ad','Ada göre']].map(([v,a])=>`<option value="${v}"${v==sira?' selected':''}>${a}</option>`).join('')}</select></label></div>
+<div><table class="h"><thead><tr><th scope="col">${tur=='konu'?'Konu':'Kalıp'}</th>${Y.map(y=>`<th scope="col" aria-label="${y}">${String(y).slice(2)}</th>`).join('')}<th scope="col" aria-label="Toplam">Top.</th></tr></thead><tbody>${R.map(r=>`<tr><th scope="row"><button type="button" data-i="${r.i}" id="r-${r.i}" aria-expanded="${r.i==acik}">${r.a}</button></th>${r.v.map(x=>`<td style="${ton(x)}">${x}</td>`).join('')}<td>${r.t}</td></tr>${r.i==acik?`<tr class="ac"><td colspan="11">${r.k?`<p><a href="#${d.id}-${r.k.n}">Bu kalıbın sayfasını aç</a></p>`:''}${liste(d,d.sorular.filter(r.f))}</td></tr>`:''}`).join('')}</tbody></table></div>
+<p class="not">Bir satıra dokun, o ${tur=='konu'?'konudan':'kalıptan'} çıkan sorular açılsın. 2020’de yalnız birinci dönem konuları soruldu, 2023’ün kapsamı daraltılmıştı, 2018 daha eski programa göreydi. ${top(d.sorular.map(s=>s[7]))} sorunun konusu tartışmalı: ikinci bir konu da savunulabilir.</p>
+<div class="nas"><h2>Bu sorular yeni programda nerede?</h2><div><div class="pr">${P.map((n,i)=>n?`<div style="flex:${n};background:${pc[i]}"></div>`:'').join('')}</div><div class="pra">${P.map((n,i)=>`<span><i style="background:${pc[i]}"></i>${pa[i]} <b>${n}</b></span>`).join('')}</div></div></div></div>`}
+
+if(AYAR.ad)$('ad').textContent='Hoş geldin '+AYAR.ad;
+if(!AYAR.dosyalar)$('in').textContent='Çıkmış sorular';
+let D0,git1=0;
+function ciz(){
+ const [a,...r]=decodeURIComponent(location.hash.slice(1)).split('-'),d=D[a],p=r.join('-'),m=$('m');let h,n=0,s=null,g=['#','Dersler'];
+ const k=d&&d.kaliplar.find(k=>k.n==+p&&p),e=d&&d.ekler.find(x=>x.id==p);
+ if(a=='dosyalar'){h=dosyalar();document.title='Dosyalar · LGS'}else if(a=='basla'){h=basla();document.title='Nereden başlamalı? · LGS'}else if(!d){h=ana();document.title='LGS soru kalıpları'}
+ else{if(k){h=kalip(d,k);n=k.n;g=['#'+d.id,d.ad+' kalıpları']}else if(e){h=rehber(d,e);g=[`#${d.id}-rehber`,d.ad+' rehberi'];s='-rehber'}else if(p=='rehber'){h=rehber(d);s='-rehber'}else if(p=='istatistik'){if(D0!=d)acik=-1;h=ist(d);s='-istatistik'}else{h=ders(d);s=''}
+ document.title=(k?k.ad:e?e.ad:d.ad+(p=='istatistik'?' istatistikleri':p=='rehber'?' rehberi':' kalıpları'))+' · LGS'}
+ D0=d;document.body.className=d?'i '+d.id:a=='dosyalar'||a=='basla'?'i':'';m.className=d?d.id:'';m.innerHTML=h;
+ $('bar').innerHTML=d||a=='dosyalar'||a=='basla'?`<a href="${g[0]}">${g[0]=='#'?'Bütün dersler':g[1]}</a>${g[0]=='#'?'':'<a href="#">Dersler</a>'}`:'';
+ for(const [i,x] of [['ba','basla'],['in','dosyalar']])a==x?$(i).setAttribute('aria-current','page'):$(i).removeAttribute('aria-current');
+ let son='mat';try{if(d)localStorage.lgsDers=d.id;son=localStorage.lgsDers||son}catch{}
+ menu(D[son]?(d?d.id:son):'mat',n,d?s:null);
+ for(const t of m.querySelectorAll('.k table'))if(!t.closest('.sek')){const w=document.createElement('div');w.style.overflowX='auto';w.style.maxWidth='none';t.replaceWith(w);w.append(t)}
+ if(git1++){scrollTo(0,0);m.querySelector('h1').focus({preventScroll:true})}
+}
+function tablo(id){$('m').innerHTML=ist(D0);id&&$(id)?.focus({preventScroll:true})}
+$('m').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.i!=null){acik=acik==b.dataset.i?-1:+b.dataset.i;tablo(b.id)}else if(b.id[1]=='-'){tur=b.id.slice(2);acik=-1;tablo(b.id)}});
+$('m').addEventListener('change',e=>{if(e.target.id=='sira'){sira=e.target.value;tablo('sira')}});
+$('ara').addEventListener('input',()=>{const w=sade($('ara').value).split(/\s+/).filter(Boolean),B=w.length?DERSLER.flatMap(d=>d.kaliplar.filter(k=>w.every(x=>k.ara.includes(x))).map(k=>[d,k])):[];
+ $('bul').innerHTML=w.length?(B.slice(0,12).map(([d,k])=>`<a class="${d.id}" href="#${d.id}-${k.n}"><i></i><span>${k.ad}<small>${d.ad}, ${k.s} soru</small></span></a>`).join('')||'<p class="not">Eşleşen kalıp yok. Daha kısa bir sözcük dene.</p>')+(B.length>12?`<p class="not">${B.length} kalıptan ilk 12’si. Bir sözcük daha ekle.</p>`:''):''});
+$('ara').addEventListener('keydown',e=>{if(e.key=='Enter'){const a=$('bul').querySelector('a');if(a)location.hash=a.hash}});
+addEventListener('hashchange',ciz);
+new MutationObserver(()=>{if($('sira'))tablo()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+ciz();
+}</script></body></html>
